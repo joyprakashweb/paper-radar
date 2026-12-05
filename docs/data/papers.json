@@ -1,5 +1,173 @@
 [
  {
+  "key": "arxiv:2607.20898",
+  "title": "Cross-streamline diffusiophoretic migration in Taylor-dispersed channel flow",
+  "authors": [
+   "Yiran Li",
+   "Mobin Alipour",
+   "Amir A. Pahlavan"
+  ],
+  "n_authors": 3,
+  "venue": "Journal of Fluid Mechanics",
+  "date": "2026-12-01",
+  "url": "https://doi.org/10.1017/jfm.2026.12270",
+  "doi": "10.1017/jfm.2026.12270",
+  "arxiv": "2607.20898",
+  "abstract": "Diffusiophoretic transport of colloids in pressure-driven channel flow is commonly analysed in two limits: an early-time regime, in which the solute field is fully two-dimensional, and a late-time macrotransport regime, in which cross-sectional homogenisation leaves only a weak axial bias on the particles. For colloids, however, many experiments operate in the broad intermediate window a squared divided by upper D Subscript s Baseline much less than t much less than a squared divided by upper D Subscript p a 2 / D s ≪ t ≪ a 2 / D p $a^2/D_{ s}\\ll t\\ll a^2/D_{\\!p}$: the solute has entered the Taylor-dispersion regime, but the particles remain effectively non-diffusive across the gap. We show that the Taylor-dispersed solute retains a residual transverse gradient that is Péclet-enhanced relative to the axial gradient and decays only as t Superscript negative 1 divided by 2 t − 1 / 2 $t^{-1",
+  "score": 9,
+  "category": "Diffusio-/chemi-osmosis & phoresis",
+  "reason": "Analyzes diffusiophoretic cross-streamline migration in Taylor-dispersed flow, a key diffusio-kinetic transport phenomenon.",
+  "preferred": true,
+  "cites": [
+   "Anderson 1989 ARFM",
+   "Velegol 2016 Soft Matter"
+  ],
+  "followed": [],
+  "is_preprint": false,
+  "group": "high",
+  "found": "2026-12-05"
+ },
+ {
+  "key": "arxiv:2612.03739",
+  "title": "Persistence dependent Upstream Rheotaxis in Chemically Active droplets",
+  "authors": [
+   "Sobiya Ashraf",
+   "Rishabh Garg",
+   "P. Kumar",
+   "Santhan Chandragiri",
+   "Dipin Pillai",
+   "Rahul Mangal"
+  ],
+  "n_authors": 6,
+  "venue": "arXiv",
+  "date": "2026-12-02",
+  "url": "https://arxiv.org/abs/2612.03739",
+  "doi": null,
+  "arxiv": "2612.03739",
+  "abstract": "Rheotaxis is the ability of microswimmers to orient relative to an external flow. Upstream rheotaxis- where swimmers must both withstand fluid motion and actively adapt to adverse flow conditions- is a frequent phenomenon and one of the leading causes of microbial contamination in biomedical devices and infection of internal organs. Understanding the physical mechanisms that drive this behavior is therefore critical not only for microbiology but also for the design of synthetic microswimmers capable of mimicking or countering such transport. Active droplets are known to exhibit upstream rheotaxis under external flow, yet how this response depends on the interplay between the relative strength of self-propulsion and advection remains poorly understood. Here, we investigate the rheotactic behavior of micron-sized 4-cyano-4'-pentylbiphenyl (5CB) oil droplets in Newtonian and non-Newtonian f",
+  "score": 7,
+  "category": "Diffusio-/chemi-osmosis & phoresis",
+  "reason": "Investigates persistence-dependent upstream rheotaxis of chemically active droplets, relevant to diffusiophoretic transport in microflows.",
+  "preferred": false,
+  "cites": [
+   "Anderson 1989 ARFM"
+  ],
+  "followed": [],
+  "is_preprint": true,
+  "group": "maybe",
+  "found": "2026-12-05"
+ },
+ {
+  "key": "doi:10.1016/j.cej.2026.184925",
+  "title": "Bio-inspired size- and charge-engineered MIL-88A(Fe) for robust seawater evaporation electricity generation",
+  "authors": [
+   "Guixin Hu",
+   "Qianyu Wei",
+   "Lingling Feng",
+   "Xueying Wen",
+   "Zhikun Dai",
+   "Xinyao Zhang",
+   "Jun Liu",
+   "Ran Niu",
+   "Jiang Gong"
+  ],
+  "n_authors": 9,
+  "venue": "Chemical Engineering Journal",
+  "date": "2026-12-01",
+  "url": "https://doi.org/10.1016/j.cej.2026.184925",
+  "doi": "10.1016/j.cej.2026.184925",
+  "arxiv": null,
+  "abstract": "",
+  "score": 7,
+  "category": "Energy harvesting & reverse electrodialysis",
+  "reason": "Investigates MOF-based hydrovoltaic energy harvesting from seawater evaporation, relevant to electrokinetic energy conversion.",
+  "preferred": false,
+  "cites": [],
+  "followed": [],
+  "is_preprint": false,
+  "group": "maybe",
+  "found": "2026-12-05"
+ },
+ {
+  "key": "doi:10.1002/zamm.70662",
+  "title": "Magneto‐Electroosmotic Effects on Ciliary‐Induced Peristaltic Flow of the Casson Nanofluid Model With Thermal Radiation and Double Diffusive Convection",
+  "authors": [
+   "Lipiya Vijayan",
+   "G. Sucharitha"
+  ],
+  "n_authors": 2,
+  "venue": "ZAMM ‐ Journal of Applied Mathematics and Mechanics / Zeitschrift für Angewandte Mathematik und Mechanik",
+  "date": "2026-12-01",
+  "url": "https://doi.org/10.1002/zamm.70662",
+  "doi": "10.1002/zamm.70662",
+  "arxiv": null,
+  "abstract": "Ciliary flow plays a vital role in bio‐inspired engineering and biomedical transport problems. To simulate the metachronal movement of cilia, a novel MHD Casson nanofluid model is proposed, incorporating the collective impact of electroosmosis and double diffusive convection in a symmetric microchannel. The mathematical formulation of the physical problem comprises the Poisson–Boltzmann equation, along with equations for momentum, energy, solute concentration, and nanoparticle volume fraction. These governing equations are simplified using the Debye–Hückel approximation and lubrication theory. Analytical solutions are obtained using the homotopy perturbation technique. The graphical representation of streamlines, pressure rise, velocity, temperature, concentration, Nusselt number, and nanoparticle volume fraction under the influence of various parameters is thoroughly studied. The result",
+  "score": 6,
+  "category": "Electroosmosis & electrophoresis",
+  "reason": "Models electroosmotic flow in ciliated microchannel with non-Newtonian fluid, MHD, and thermal effects.",
+  "preferred": false,
+  "cites": [],
+  "followed": [],
+  "is_preprint": false,
+  "group": "maybe",
+  "found": "2026-12-05"
+ },
+ {
+  "key": "arxiv:2603.17678",
+  "title": "Label-free quantitative imaging of two-dimensional concentration gradients using Fabry–Pérot interferometry",
+  "authors": [
+   "Taieesa Peshkovsky",
+   "Stefan Andreas Schmid",
+   "David W. Taylor",
+   "Robert W. Style",
+   "Lucio Isa",
+   "Federico Paratore"
+  ],
+  "n_authors": 6,
+  "venue": "Flow",
+  "date": "2026-12-03",
+  "url": "https://doi.org/10.1017/flo.2026.10073",
+  "doi": "10.1017/flo.2026.10073",
+  "arxiv": "2603.17678",
+  "abstract": "Concentration gradients at the microscale play a central role in many physical, chemical and biological systems, yet their quantitative visualisation remains challenging due to the limited optical contrast associated with changes in concentration. Here, we present the refractive-index observer (RIO), a label-free interferometric tool for quantitative imaging of refractive index, and thus concentration, fields in microfluidic systems. Implemented using a Fabry–Pérot microfluidic chip mounted on a standard optical microscope, RIO measures changes in refractive index with respect to a reference state with a per-pixel precision of the order of 1 times 10 Superscript negative 5 1 × 10 − 5 $1 \\times 10^{-5}$ refractive-index units using a standard CMOS camera, enabling high sensitivity two-dimensional imaging. We characterise the refractive-index resolution and spatio-temporal performance of t",
+  "score": 5,
+  "category": "Biomedical & lab-on-chip devices",
+  "reason": "Develops label-free interferometric imaging of concentration gradients in microfluidics, enabling quantitative study of diffusio-osmotic phenomena.",
+  "preferred": false,
+  "cites": [],
+  "followed": [],
+  "is_preprint": false,
+  "group": "maybe",
+  "found": "2026-12-05"
+ },
+ {
+  "key": "doi:10.1002/elps.70198",
+  "title": "Effects of Aspect Ratio and Power‐Law Rheology on Mass Transport of Neutral Solute Driven by Mixed Electroosmotic Flow Through Porous‐Walled Rough Microchannel",
+  "authors": [
+   "Ajay Kumar",
+   "Harika Pilla",
+   "Sirshendu De"
+  ],
+  "n_authors": 3,
+  "venue": "Electrophoresis",
+  "date": "2026-12-02",
+  "url": "https://doi.org/10.1002/elps.70198",
+  "doi": "10.1002/elps.70198",
+  "arxiv": null,
+  "abstract": "In this study, the mass-transport characteristics of a neutral solute through a porous-walled rough microchannel are investigated under the combined effects of pressure and electric fields for non-Newtonian power-law fluids. The novelty of the present work lies in examining the effects of wall roughness, fluid rheology, and channel aspect ratio ( α ) on the solute permeation mass flux across the porous wall. The Poisson-Boltzmann, Cauchy momentum, and species convection-diffusion equations are solved numerically for both smooth and rough wall profiles to determine the corresponding electric potential, velocity, and concentration distributions. A higher relative roughness amplitude ( δ = 0.1 ) and roughness wavenumber ( λ = 10 ) decrease the average cross-sectional velocity by up to 16% for the dilatant fluid in comparison with smooth wall, thereby promoting higher solute permeation mass ",
+  "score": 8,
+  "category": "Electroosmosis & electrophoresis",
+  "reason": "Examines mixed electroosmotic/pressure-driven transport of neutral solutes in rough porous-walled microchannels with non-Newtonian rheology.",
+  "preferred": false,
+  "cites": [],
+  "followed": [
+   "Sirshendu De"
+  ],
+  "is_preprint": false,
+  "group": "author",
+  "found": "2026-12-05"
+ },
+ {
   "key": "arxiv:2610.02474",
   "title": "Linear stability of electroconvection in a viscoelastic electrolyte: polymeric-work pathways and eigenmode selection",
   "authors": [
