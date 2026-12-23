@@ -1,5 +1,202 @@
 [
  {
+  "key": "doi:10.1039/d6ta07420k",
+  "title": "Nature-Derived Materials-Based Nanofluidic Membranes in Advancing Sustainable Blue Energy Technologies: State-of-the-Art, Computational Insights, and Opportunities.",
+  "authors": [
+   "Suchhanda Swain",
+   "Subhashree Mohapatra",
+   "Dinesh  Kumar Pala",
+   "N. R. Aswathy",
+   "Bikash Kumar Jena"
+  ],
+  "n_authors": 5,
+  "venue": "Journal of Materials Chemistry A",
+  "date": "2027-01-01",
+  "url": "https://doi.org/10.1039/d6ta07420k",
+  "doi": "10.1039/d6ta07420k",
+  "arxiv": null,
+  "abstract": "The relentless pace of urban modernisation and the shifting global energy landscape pose an alarming threat to efforts to develop alternative, clean, and sustainable energy sources. Among various ambient resources,...",
+  "score": 9,
+  "category": "Energy harvesting & reverse electrodialysis",
+  "reason": "Reviews nanofluidic membranes for blue energy harvesting, directly relevant to reverse electrodialysis applications.",
+  "preferred": true,
+  "cites": [],
+  "followed": [],
+  "is_preprint": false,
+  "group": "high",
+  "found": "2026-12-23"
+ },
+ {
+  "key": "doi:10.26434/chemrxiv.15014759/v1",
+  "title": "Nanopipette Sensing of a Model Polycation, Poly-L-lysine: Translocation, Surface Adsorption Kinetics, and Loss from Solution",
+  "authors": [
+   "Garrett Bradshaw",
+   "Ryan Duderstadt",
+   "Kyung Seo Kim",
+   "Tithi Lai",
+   "Y. M. Nuwan D. Y. Bandara"
+  ],
+  "n_authors": 5,
+  "venue": "ChemRxiv",
+  "date": "2026-12-22",
+  "url": "https://doi.org/10.26434/chemrxiv.15014759/v1",
+  "doi": "10.26434/chemrxiv.15014759/v1",
+  "arxiv": null,
+  "abstract": "Polycations are used to modify nanopore surfaces because they bind strongly to negatively charged pore walls. However, this same affinity has largely kept them out of solid-state nanopore sensing, which has focused almost exclusively on neutral polymers (e.g., PEG, glycans) and polyanions such as DNA. Here, we used poly-L-lysine (PLL) as a model to study the translocation properties of polycations through unmodified quartz nanopipettes across voltages, electrolyte identities (LiCl, NaCl, and KCl), ionic strengths (2 M and 250 mM), and pH values (~4 to ~8). Driving translocations from bath to pipette allowed recordings lasting several hours despite strong polymer–wall interactions, while the reverse direction was plagued by initial pore instabilities followed by meager event rates. The distributions of pulse depth (ΔI) and pulse width (Δt) across the diverse solution chemistries were mode",
+  "score": 9,
+  "category": "DNA sequencing & nanopore sensing",
+  "reason": "Studies polycation translocation in nanopipettes, relevant to nanopore sensing and polymer-electrokinetic interactions.",
+  "preferred": false,
+  "cites": [],
+  "followed": [],
+  "is_preprint": true,
+  "group": "high",
+  "found": "2026-12-23"
+ },
+ {
+  "key": "arxiv:2612.36536",
+  "title": "Dynamic Mechanics of Single-Polymer Chains Under Forced Sinusoidal Oscillation",
+  "authors": [
+   "Nagaraj Nagalingam",
+   "Zi-En Ooi",
+   "Beatrice W. Soh"
+  ],
+  "n_authors": 3,
+  "venue": "arXiv",
+  "date": "2026-12-22",
+  "url": "https://arxiv.org/abs/2612.36536",
+  "doi": null,
+  "arxiv": "2612.36536",
+  "abstract": "Dynamic mechanical analysis, which measures how a material responds to oscillatory loading, is central to understanding how polymeric materials store and dissipate energy, yet the molecular origins of this response are inferred and not observed directly. In this work, we perform its single-molecule analog by driving pre-stretched DNA molecules in a planar elongational electrokinetic field with sinusoidal forcing at frequencies 0.05-8 Hz. The quantitative agreement between experiments, a one-dimensional worm-like chain model and three-dimensional Brownian dynamics simulation validates the proposed model. Across contour lengths, persistence lengths and viscosities, the amplitudes of DNA extension collapse onto common frequency response curves, set by the tension-dependent stiffness of the chain at low frequency and by viscous drag at high frequency. In contrast, while the phase response is",
+  "score": 8,
+  "category": "Electroosmosis & electrophoresis",
+  "reason": "Uses electrokinetic fields to drive single DNA dynamics, validating models for polymer mechanics relevant to nanopore sensing.",
+  "preferred": false,
+  "cites": [],
+  "followed": [],
+  "is_preprint": true,
+  "group": "high",
+  "found": "2026-12-23"
+ },
+ {
+  "key": "arxiv:2612.35275",
+  "title": "Architecting water into silicon and silica",
+  "authors": [
+   "Manfred May",
+   "Philipp Timm",
+   "Maria Isabelle Maiwald",
+   "Serhan Acikgöz",
+   "Dirk Herzog",
+   "Jingxuan Zeng",
+   "Imke Greving",
+   "Sami Wirtensohn",
+   "Berit Zeller‐Plumhoff",
+   "Andreas Moschallski"
+  ],
+  "n_authors": 16,
+  "venue": "arXiv",
+  "date": "2026-12-21",
+  "url": "https://arxiv.org/abs/2612.35275",
+  "doi": null,
+  "arxiv": "2612.35275",
+  "abstract": "Biological materials derive a wide range of functions from a few abundant elements, often by integrating water as a working fluid into hierarchical architectures. Engineered materials, by contrast, are usually designed through composition and treat water as a processing medium or an external operating environment. Here we combine scalable additive manufacturing and self-organized porosity to vascularize freeform silicon and silica monoliths through a hydraulically connected hierarchy spanning seven orders of magnitude. Laser-printed networks program centimetre-scale transport, while nanopores generate capillary suction and a large internal interface. This division of labour decouples liquid delivery from interfacial area, overcoming the trade-off imposed by a single pore size. Water traverses three centimetres of a vascularized monolith in nine minutes, versus twelve hours in benchmark n",
+  "score": 4,
+  "category": "Other",
+  "reason": "Engineers hierarchical vascularization in silicon/silica for rapid water transport; demonstrates passive capillary flow, not electrokinetic.",
+  "preferred": false,
+  "cites": [],
+  "followed": [
+   "Howard A. Stone"
+  ],
+  "is_preprint": true,
+  "group": "author",
+  "found": "2026-12-23"
+ },
+ {
+  "key": "arxiv:2612.33682",
+  "title": "Effective Medium Theory for Concentrated Electrolytes based on Clusters of Short-Range Molecular Associations",
+  "authors": [
+   "Daniel M. Markiewitz",
+   "Dhyllan A. Skiba",
+   "Betar Maurkah Gallant",
+   "Martin Z. Bazant"
+  ],
+  "n_authors": 4,
+  "venue": "arXiv",
+  "date": "2026-12-20",
+  "url": "https://arxiv.org/abs/2612.33682",
+  "doi": null,
+  "arxiv": "2612.33682",
+  "abstract": "Accounting for the distribution of local short-range structures, their \"pure phase\" physical properties, and structural inhomogeneities provide a general theory to capture the compositional variations in the effective macroscopic properties. We detail the foundations and restrictions of cluster effective medium (CEM) theory, a theory of macroscopic properties of concentrated electrolytes based on populations of clusters of short-range ion-ion and ion-solvent associations. Additionally, we formalize mean-field associating site thermodynamics (MFAST) theory connecting the populations' local molecular clusters to short-range ion-ion and ion-solvent associations. The bottom-up construction and simple formulation of the theories provide clear interpretations into macroscopic properties creating a MFAST-CEM framework. To validate and illustrate CEM's utility and robustness, we apply the MFAST-",
+  "score": 6,
+  "category": "Ion transport in nanopores & nanochannels",
+  "reason": "Develops cluster effective medium theory for concentrated electrolyte properties like diffusivity and permittivity, relevant for nanochannel transport modeling.",
+  "preferred": false,
+  "cites": [],
+  "followed": [
+   "Martin Z. Bazant"
+  ],
+  "is_preprint": true,
+  "group": "author",
+  "found": "2026-12-23"
+ },
+ {
+  "key": "arxiv:2612.33641",
+  "title": "Mapping Molecular Vibrations to Composition-Dependent Properties of Concentrated Electrolytes",
+  "authors": [
+   "Daniel M. Markiewitz",
+   "Dhyllan A. Skiba",
+   "Martin Z. Bazant",
+   "Betar Maurkah Gallant"
+  ],
+  "n_authors": 4,
+  "venue": "arXiv",
+  "date": "2026-12-20",
+  "url": "https://arxiv.org/abs/2612.33641",
+  "doi": null,
+  "arxiv": "2612.33641",
+  "abstract": "Electrolyte engineering has been a key contributor to the development of state-of-the-art Li-ion and Li-metal batteries. While much research has focused on local structuring, especially in concentrated electrolytes, there is relatively limited understanding of how microscopic structure connects to emergent properties such as diffusivity and dielectric permittivity, which are essential to battery design. Here, we introduce a mathematical framework combining mean-field associating site thermodynamics (MFAST) and cluster effective medium (CEM) theory for the analysis of vibrational spectra of concentrated electrolytes---mapping local molecular structuring to compositional variations of several engineering-relevant electrolyte properties. For a representative set of solvent-in-salt electrolytes, we are able to accurately predict molecular diffusivities and dielectric permittivity across a wi",
+  "score": 6,
+  "category": "Ion transport in nanopores & nanochannels",
+  "reason": "Maps vibrational spectra to concentrated electrolyte properties via MFAST-CEM framework; useful for interpreting confined ion transport.",
+  "preferred": false,
+  "cites": [],
+  "followed": [
+   "Martin Z. Bazant"
+  ],
+  "is_preprint": true,
+  "group": "author",
+  "found": "2026-12-23"
+ },
+ {
+  "key": "arxiv:2612.33671",
+  "title": "Cluster Effective Medium Theory for Concentrated Electrolytes: From Molecular Associations to Macroscopic Properties",
+  "authors": [
+   "Daniel M. Markiewitz",
+   "Dhyllan A. Skiba",
+   "Betar Maurkah Gallant",
+   "Martin Z. Bazant"
+  ],
+  "n_authors": 4,
+  "venue": "arXiv",
+  "date": "2026-12-20",
+  "url": "https://arxiv.org/abs/2612.33671",
+  "doi": null,
+  "arxiv": "2612.33671",
+  "abstract": "Understanding how molecular-level interactions give rise to macroscopic properties remains an open and challenging problem for the rational design of concentrated electrolytes and ionic liquids. Here, we propose a general Cluster Effective Medium (CEM) theory to predict the coarse-grained bulk electrolyte properties from the statistical mechanics of short-range ion-ion and ion-solvent associations. Having captured short-range correlations in the cluster distributions, we apply classical effective-medium theories to predict bulk properties from the estimated volume fraction and independent property contribution of each type of cluster. Even for very complex local environments, when given the limiting values for dilute and super-concentrated solutions CEM theory can predict the composition-dependence of diverse macroscopic properties, such as the ionic diffusivities, dielectric permittivit",
+  "score": 6,
+  "category": "Ion transport in nanopores & nanochannels",
+  "reason": "Proposes CEM theory predicting macroscopic electrolyte properties from molecular associations; applicable to nanochannel electrokinetics.",
+  "preferred": false,
+  "cites": [],
+  "followed": [
+   "Martin Z. Bazant"
+  ],
+  "is_preprint": true,
+  "group": "author",
+  "found": "2026-12-23"
+ },
+ {
   "key": "doi:10.1016/j.desal.2026.121146",
   "title": "Energy-autonomous water and electrokinetic power generator for simultaneous distilled water and electricity production",
   "authors": [
