@@ -1,5 +1,190 @@
 [
  {
+  "key": "doi:10.1016/j.nantod.2026.103278",
+  "title": "Thermal control of nanopore systems: From single-molecule transport to functional nanofluidics",
+  "authors": [
+   "Muhammad Sajeer P",
+   "Jufan Zhang"
+  ],
+  "n_authors": 2,
+  "venue": "Nano Today",
+  "date": "2026-12-28",
+  "url": "https://doi.org/10.1016/j.nantod.2026.103278",
+  "doi": "10.1016/j.nantod.2026.103278",
+  "arxiv": null,
+  "abstract": "Nanopore technology has been established as a versatile platform for single-molecule analysis, enabling applications ranging from DNA and protein sequencing to ionic computing. While experimental parameters such as voltage bias, electrolyte composition, and pH are routinely optimized to enhance nanopore performance, temperature is often treated as a background variable rather than an active control parameter. Yet temperature fundamentally influences the localized nanoscale environment and performance of a nanopore system, including ionic transport, nanopore stability, electrical noise, biomolecular structure, and translocation dynamics. In this Review, we provide a comprehensive overview of thermal impacts in biological, solid-state, and hybrid nanopores. We discuss how temperature affects baseline ionic currents, signal-to-noise ratio, pore stability, DNA and protein transport, thermoph",
+  "score": 9,
+  "category": "Thermal effects (thermophoresis, thermo-electro)",
+  "reason": "Review of thermal effects on ionic transport and biomolecular dynamics in nanopores, directly matching the researcher's focus on thermally driven transport.",
+  "preferred": false,
+  "cites": [
+   "Bocquet & Charlaix 2010"
+  ],
+  "followed": [],
+  "is_preprint": false,
+  "group": "high",
+  "found": "2026-12-29"
+ },
+ {
+  "key": "doi:10.20517/aec.2026.39",
+  "title": "Mechanical resilience meets ion selectivity in osmotic energy harvesting",
+  "authors": [
+   "Guangtao Zan",
+   "Jingzhe Xue"
+  ],
+  "n_authors": 2,
+  "venue": "Advanced Energy Conversion",
+  "date": "2026-12-28",
+  "url": "https://doi.org/10.20517/aec.2026.39",
+  "doi": "10.20517/aec.2026.39",
+  "arxiv": null,
+  "abstract": "",
+  "score": 8,
+  "category": "Energy harvesting & reverse electrodialysis",
+  "reason": "Addresses osmotic energy harvesting and ion selectivity, directly relevant to the researcher's energy applications.",
+  "preferred": false,
+  "cites": [],
+  "followed": [],
+  "is_preprint": false,
+  "group": "high",
+  "found": "2026-12-29"
+ },
+ {
+  "key": "doi:10.1016/j.ceja.2026.101665",
+  "title": "2D-Nanostructured Membranes for Lithium Recovery: From Material Design to Selective Ion Transport",
+  "authors": [
+   "Asif Hasan Ridoy",
+   "A K M Abirul Haque",
+   "Chanyapat Sriviroch",
+   "Arindam Mukhopadhyay",
+   "Meng Shi",
+   "Ali Ashraf"
+  ],
+  "n_authors": 6,
+  "venue": "Chemical Engineering Journal Advances",
+  "date": "2026-12-01",
+  "url": "https://doi.org/10.1016/j.ceja.2026.101665",
+  "doi": "10.1016/j.ceja.2026.101665",
+  "arxiv": null,
+  "abstract": "The growing demand for lithium (Li) in energy storage has intensified the need for efficient and sustainable recovery from brines and waste streams. Electrodialysis (ED) with Li-selective ion-exchange membranes is an attractive route because it uses electricity instead of chemical reagents, but conventional membranes struggle to separate Li + from competing cations, particularly monovalent Na + and K + . Two-dimensional (2D) materials such as graphene oxide (GO), reduced GO and MXenes offer tunable sub-nanometre interlayer channels and surface chemistry that can enable selective Li + transport. This review critically examines 2D-nanostructured membranes for electrochemical Li recovery, from material design to selective ion transport. We analyse the separation mechanisms—partial dehydration, steric and Donnan exclusion and ion–functional-group interactions—and how ion-exchange capacity, w",
+  "score": 7,
+  "category": "Desalination & electrodialysis",
+  "reason": "Reviews 2D membranes for selective ion transport in electrodialysis, relevant to membrane transport physics.",
+  "preferred": false,
+  "cites": [],
+  "followed": [],
+  "is_preprint": false,
+  "group": "maybe",
+  "found": "2026-12-29"
+ },
+ {
+  "key": "doi:10.1103/cpxs-gtq8",
+  "title": "Colloquium: Spontaneous symmetry breaking of active particles in viscous environments",
+  "authors": [
+   "Ory Schnitzer",
+   "E. Yariv"
+  ],
+  "n_authors": 2,
+  "venue": "Reviews of Modern Physics",
+  "date": "2026-12-28",
+  "url": "https://doi.org/10.1103/cpxs-gtq8",
+  "doi": "10.1103/cpxs-gtq8",
+  "arxiv": null,
+  "abstract": "Active particles typically exploit built-in asymmetries to convert available energy into directed motion. A distinct paradigm emerges when directed motion arises instead from spontaneous symmetry breaking (SSB), enabled by nonlinearity and triggered by instability. This Colloquium examines the onset of SSB in continuum models of isotropic active particles in viscous fluids, motivated by recent experiments and theoretical advances across diverse systems. We focus on the zero-Reynolds-number regime, where the linearity and instantaneity of Stokes flows demand that SSB involves coupling of the hydrodynamics to auxiliary physics, such as solute transport and kinetics, electromagnetism or elasticity. We begin by reviewing the motion of passive particles and conventional swimmers in Stokes flow. This is followed by a phenomenological description of a symmetry-breaking active particle, where th",
+  "score": 6,
+  "category": "Electroosmosis & electrophoresis",
+  "reason": "Analyzes Quincke effect and chemically active colloids in Stokes flow, relevant to electrokinetic transport mechanisms.",
+  "preferred": false,
+  "cites": [
+   "Anderson 1989 ARFM"
+  ],
+  "followed": [],
+  "is_preprint": false,
+  "group": "maybe",
+  "found": "2026-12-29"
+ },
+ {
+  "key": "doi:10.1142/s0219581x2650050x",
+  "title": "Thermal Management of Sutterby Hybrid Nanofluids in Biomedical Microfluidic Systems: Electro-magnetohydrodynamic and Radiative Influences",
+  "authors": [
+   "Katta Ramesh",
+   "Sami Ullah Khan",
+   "Kuppalapalle Vajravelu",
+   "Ram Kishun Lodhi",
+   "Nehad Ali Shah"
+  ],
+  "n_authors": 5,
+  "venue": "International Journal of Nanoscience",
+  "date": "2026-12-26",
+  "url": "https://doi.org/10.1142/s0219581x2650050x",
+  "doi": "10.1142/s0219581x2650050x",
+  "arxiv": null,
+  "abstract": "The present research explores the interaction of electro-magnetohydrodynamic (EMHD) and radiative effects on the peristaltic movement of Sutterby hybrid nanofluids in an asymmetric microchannel and their application as biomedical microfluidic thermal management systems. The hybrid nanofluids consist of copper and cobalt nanoparticles dispersed in an aqueous medium of blood. Long wavelength and low Reynolds number approximations have been employed in order to make the complex rheological characteristics of Sutterby fluids (which can have shear thinning and shear thickening properties) easier to model. The nonlinear coupled momentum and energy equations, including Joule heating, Electroosmosis and Thermal radiation are solved numerically using the MATLAB bvp4c function. It is noted from the results that, in the centre of the channel, increment in Hartmann number produce a consistent decrea",
+  "score": 6,
+  "category": "Biomedical & lab-on-chip devices",
+  "reason": "Studies electroosmosis and EMHD effects in biomedical microchannels for thermal management.",
+  "preferred": false,
+  "cites": [],
+  "followed": [],
+  "is_preprint": false,
+  "group": "maybe",
+  "found": "2026-12-29"
+ },
+ {
+  "key": "doi:10.1016/j.memsci.2026.126583",
+  "title": "Synergistic Ion Capture–Release Mechanism in Asymmetric Bionic-Nanochannels Overcomes the Ion Selectivity-Permeability Trade-off",
+  "authors": [
+   "Chengcheng Li",
+   "Shen Li",
+   "Ting Wang",
+   "Yajie Zhong",
+   "Zhongxin Liu",
+   "Mingxin Zhang",
+   "Wei Huang"
+  ],
+  "n_authors": 7,
+  "venue": "Journal of Membrane Science",
+  "date": "2026-12-01",
+  "url": "https://doi.org/10.1016/j.memsci.2026.126583",
+  "doi": "10.1016/j.memsci.2026.126583",
+  "arxiv": null,
+  "abstract": "",
+  "score": 6,
+  "category": "Ion transport in nanopores & nanochannels",
+  "reason": "Investigates ion capture-release mechanisms in asymmetric nanochannels, relevant to ion selectivity and transport.",
+  "preferred": false,
+  "cites": [],
+  "followed": [],
+  "is_preprint": false,
+  "group": "maybe",
+  "found": "2026-12-29"
+ },
+ {
+  "key": "doi:10.1063/5.0362290",
+  "title": "Unveiling the electrostatic screening length in aqueous electrolytes: Beyond experimental limitations",
+  "authors": [
+   "Patrick Kékicheff"
+  ],
+  "n_authors": 1,
+  "venue": "The Journal of Chemical Physics",
+  "date": "2026-12-28",
+  "url": "https://doi.org/10.1063/5.0362290",
+  "doi": "10.1063/5.0362290",
+  "arxiv": null,
+  "abstract": "Electrostatic interactions and the resulting electrical double layer in aqueous solutions govern numerous biological and soft matter phenomena, with charge screening playing a critical role in structuring electrolytes at interfaces and under confinement. While it is well established that the electrical double-layer interaction decays exponentially at large separations, deviations from the mean-field Debye screening length arise from complex microscopic mechanisms, such as ion correlations, finite-size effects, and charge asymmetry. Accurately capturing these subtle departures through direct force measurements is essential for validating theoretical models; however, the existing literature remains heavily conflicted due to experimental artifacts, instrumental limitations, and data analysis discrepancies. These long-standing ambiguities are here systematically addressed by evaluating direc",
+  "score": 5,
+  "category": "Ion transport in nanopores & nanochannels",
+  "reason": "Reviews electrostatic screening length and electrical double layers in electrolytes, relevant to nanochannel transport physics.",
+  "preferred": false,
+  "cites": [
+   "Bocquet & Charlaix 2010"
+  ],
+  "followed": [],
+  "is_preprint": false,
+  "group": "maybe",
+  "found": "2026-12-29"
+ },
+ {
   "key": "doi:10.5281/zenodo.25650710",
   "title": "Ultrathin Charged Wires Break the Pressure-to-Electricity Efficiency Ceiling of Straight No-Slip Pores",
   "authors": [
