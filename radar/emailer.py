@@ -120,12 +120,16 @@ def send(mail_id, mail_token, mail_to, subject, html_body, text_body):
     msg.attach(MIMEText(text_body, "plain", "utf-8"))
     msg.attach(MIMEText(html_body, "html", "utf-8"))
     for attempt in range(4):  # Gmail sometimes drops the connection; try again
+        step = "connect"
         try:
             with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
+                step = "login"
                 s.login(mail_id, mail_token)
+                step = "send"
                 s.sendmail(mail_id, [x.strip() for x in mail_to.split(",")], msg.as_string())
             return
-        except (smtplib.SMTPServerDisconnected, ConnectionError, TimeoutError):
+        except (smtplib.SMTPServerDisconnected, ConnectionError, TimeoutError) as e:
+            print(f"[email] try {attempt + 1}: failed at {step}: {e}", flush=True)
             if attempt == 3:
                 raise
             time.sleep(30 * (attempt + 1))

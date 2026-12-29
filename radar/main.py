@@ -235,16 +235,18 @@ def main():
         return
 
     # ---- save state and web page data
-    for p in processed:
-        for a in p["aliases"]:
-            seen[a] = today
+    if email_ok is not False:  # if the email failed, these papers go in the next one
+        for p in processed:
+            for a in p["aliases"]:
+                seen[a] = today
     cutoff = (today_ist - timedelta(days=150)).isoformat()
     state["seen"] = {k: v for k, v in seen.items() if v >= cutoff}
     state["runs"] = state.get("runs", 0) + 1
     state["last_run"] = datetime.now(IST).isoformat(timespec="minutes")
     save_json(STATE, state)
 
-    papers = load_json(PAPERS, [])
+    new_keys = {p["key"] for p in processed}
+    papers = [p for p in load_json(PAPERS, []) if p["key"] not in new_keys]
     papers = ([public_record(p, "high", today) for p in high] +
               [public_record(p, "maybe", today) for p in maybe] +
               [public_record(p, "author", today) for p in by_auth] + papers)
