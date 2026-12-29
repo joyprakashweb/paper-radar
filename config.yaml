@@ -94,9 +94,8 @@ preferred_venues:
 
 ai:
   # Tried in order; the first one that answers is used.
-  models: ["google/gemma-4-31b-it", "nvidia/nemotron-3-ultra-550b-a55b",
-           "minimaxai/minimax-m3.1-flash", "mistralai/mistral-large-4-1t-a52b",
-           "nvidia/nemotron-3.5-lightning-30b-a3b"]
+  models: ["nvidia/nemotron-3-ultra-550b-a55b", "nvidia/nemotron-3.5-super-vl-120b-a12b",
+           "nvidia/nemotron-3.5-lightning-30b-a3b", "minimaxai/minimax-m3.1-flash"]
   batch_size: 8          # papers per AI request
   parallel_requests: 3   # stays well under NVIDIA's free rate limit
   high_score: 8          # >= this: "Highly relevant"

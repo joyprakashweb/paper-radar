@@ -86,6 +86,8 @@ class Scorer:
                 {"role": "user", "content": "Papers:\n" + json.dumps(
                     [_paper_block(i, p) for i, p in enumerate(papers)], ensure_ascii=False)}]
         body = {"model": model, "messages": msgs, "temperature": 0.1, "max_tokens": 6000}
+        if "nemotron-3.5" in model:  # thinks by default and can use up max_tokens before answering
+            body["chat_template_kwargs"] = {"enable_thinking": False}
         r = requests.post(URL, json=body, timeout=180,
                           headers={"Authorization": f"Bearer {self.key}", "Accept": "application/json"})
         with self.lock:
@@ -129,7 +131,7 @@ class Scorer:
                 log(f"{model}: {msg[:160]}")
                 if attempts % 2 == 0:  # two failures on this model -> switch
                     with self.lock:
-                        if self.models[self.model_idx] == model:
+                        if self.model_idx < len(self.models) and self.models[self.model_idx] == model:
                             self.model_idx += 1
                             if self.model_idx < len(self.models):
                                 log("switching to", self.models[self.model_idx])
